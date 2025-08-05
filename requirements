@@ -1,0 +1,5 @@
+#requirements.txt
+streamlit
+tiktoken
+langchain
+langgraph
